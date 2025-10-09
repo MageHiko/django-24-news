@@ -46,7 +46,7 @@ MIDDLEWARE = [
 ]
 
 CORS_ALLOWED_ORIGINS = [
-    "https://MageHiko.github.io/",
+    "https://MageHiko.github.io",
 ]
 
 ROOT_URLCONF = "newsapi.urls"

@@ -26,5 +26,8 @@ class Migration(migrations.Migration):
                 ("description", models.TextField()),
                 ("image", models.URLField()),
             ],
+            options={
+                "db_table":"news24",
+            },
         ),
     ]

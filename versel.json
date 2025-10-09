@@ -1,6 +1,6 @@
 {
     "version":2,
-    "buillds":[
+    "builds":[
         {
             "src":"newsapi/wsgi.py",
             "use":"@vercel/python"

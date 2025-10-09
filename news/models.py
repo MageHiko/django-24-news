@@ -6,5 +6,8 @@ class News24(models.Model):
     description = models.TextField()
     image = models.URLField()
 
+    class Meta:
+        db_table = 'news24'
+
     def __str__(self):
         return self.title

@@ -46,7 +46,7 @@ MIDDLEWARE = [
 ]
 
 CORS_ALLOWED_ORIGINS = [
-    "https://hikmet-mirzeyevs.github.io",
+    "https://magehiko.github.io/",
 ]
 
 ROOT_URLCONF = "newsapi.urls"
